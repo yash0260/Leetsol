@@ -1,16 +1,16 @@
 class Solution {
 public:
-void dfs(int i,int j,vector<vector<char>>& grid,int n, int m){
-grid[i][j]='2';
-int dr[]={-1,1,0,0};
-int dc[]={0,0,-1,1};
-for(int k=0;k<4;k++){
-    int newr=i+dr[k];
-    int newc=j+dc[k];
-    if(newr>=0 && newr<n && newc>=0 && newc <m && grid[newr][newc]=='1'){
-        dfs(newr,newc,grid,n,m);
+void dfs(int i, int j, vector<vector<char>>&grid, int n,int m){
+    grid[i][j]='2';
+    int dr[]={-1,1,0,0};
+    int dc[]={0,0,-1,1};
+    for(int k=0;k<4;k++){
+        int newr=i+dr[k];
+        int newc=j+dc[k];
+        if(newr>=0 && newr<n && newc>=0 && newc<m && grid[newr][newc]=='1'){
+            dfs(newr,newc,grid,n,m);
+        }
     }
-}
 }
     int numIslands(vector<vector<char>>& grid) {
         int n=grid.size();
