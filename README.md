@@ -346,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3838-weighted-word-mapping](https://github.com/yash0260/Leetsol/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/yash0260/Leetsol/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/yash0260/Leetsol/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/yash0260/Leetsol/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/yash0260/Leetsol/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/yash0260/Leetsol/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/yash0260/Leetsol/tree/master/3903-smallest-stable-index-i) |
@@ -880,6 +881,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3483-unique-3-digit-even-numbers](https://github.com/yash0260/Leetsol/tree/master/3483-unique-3-digit-even-numbers) |
 | [3546-equal-sum-grid-partition-i](https://github.com/yash0260/Leetsol/tree/master/3546-equal-sum-grid-partition-i) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/yash0260/Leetsol/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/yash0260/Leetsol/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Math
 |  |
 | ------- |
