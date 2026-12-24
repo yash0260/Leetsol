@@ -907,6 +907,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/yash0260/Leetsol/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/yash0260/Leetsol/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/yash0260/Leetsol/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/yash0260/Leetsol/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/yash0260/Leetsol/tree/master/0368-largest-divisible-subset) |
 | [0396-rotate-function](https://github.com/yash0260/Leetsol/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yash0260/Leetsol/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1386,4 +1387,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yash0260/Leetsol/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yash0260/Leetsol/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
