@@ -1,30 +1,18 @@
 class Solution {
 public:
     string longestCommonPrefix(vector<string>& strs) {
-        if (strs.empty()) {
-            return "";
-        }
-
-        int n = strs.size();
-
-        for (int i = 0; i < strs[0].size(); i++) {
-
-            char ch = strs[0][i];
-
-            for (int j = 1; j < n; j++) {
-
-                // Check string length
-                if (i >= strs[j].size()) {
-                    return strs[0].substr(0, i);
-                }
-
-                // Check character mismatch
-                if (strs[j][i] != ch) {
-                    return strs[0].substr(0, i);
-                }
+        int n=strs.size();
+        sort(strs.begin(),strs.end());
+        string a=strs[0];
+        string k=strs[n-1];
+        int len=0;
+        for(int i=0;i<a.size();i++){
+            if(a[i]==k[i]){
+                len++;
+            }else{
+                break;
             }
         }
-
-        return strs[0];
+        return a.substr(0,len);
     }
 };
